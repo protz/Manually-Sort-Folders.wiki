@@ -14,4 +14,4 @@ Here's an account with perfectly sorted folders:
 
 <h1>Getting it!</h1>
 
-This website just contains the source code. I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
+This website just contains the source code. I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
