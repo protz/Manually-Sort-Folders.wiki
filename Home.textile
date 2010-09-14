@@ -1,1 +1,17 @@
-Welcome to the Manually-Sort-Folders wiki!
+<h1>Description</h1>
+
+Manually Sort Folders is a Thunderbird extension that allows you to <b>manually sort your folders in the folder pane</b>, thus providing a fix for <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=193314">bug 193314</a>. Thunderbird always sorts the folders in a given account alphabetically. Sometimes (especially when using Gmail+IMAP) there are many folders for an account, and being able to sort these folders to put the most important ones on top would be useful. This extension allows you to do just that.
+
+Additional features include being able to use a better sort function that takes into account Unicode control characters (Thunderbird ignores them by default), allowing you to <a href="http://lifehacker.com/5187531/customize-your-gmail-labels-with-unicode-characters">customize your Gmail labels with Unicode characters</a> instead of manually setting a sort order. Subfolders can be sorted too.
+
+Newer features include <b>sorting accounts</b> and <b>choosing the startup folder</b>.
+
+<h1>Screenshot</h1>
+
+Here's an account with perfectly sorted folders:
+
+!http://jonathan.protzenko.free.fr/msf.png!
+
+<h1>Getting it!</h1>
+
+This website just contains the source code. I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
