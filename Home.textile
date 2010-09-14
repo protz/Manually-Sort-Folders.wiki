@@ -12,6 +12,10 @@ Here's an account with perfectly sorted folders:
 
 !http://jonathan.protzenko.free.fr/msf.png!
 
+<h1>Bugs/feature requests</h1>
+
+I welcome bug reports and feature requests. Please add them <a href="http://github.com/protz/Manually-Sort-Folders/issues">here</a> if not done already.
+
 <h1>Getting it!</h1>
 
 This website just contains the source code. I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
