@@ -12,10 +12,18 @@ Here's an account with perfectly sorted folders:
 
 !http://jonathan.protzenko.free.fr/msf.png!
 
+<h1>Downloads</h1>
+
+This website just contains the source code.
+
+<h2>Stable version</h2>
+
+This website is about the development version. The stable version is available on <a href="https://addons.mozilla.org/en-US/thunderbird/addon/15102">addons.mozilla.org</a>.
+
+<h2>Development version</h2>
+
+I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
+
 <h1>Bugs/feature requests</h1>
 
 I welcome bug reports and feature requests. Please add them <a href="http://github.com/protz/Manually-Sort-Folders/issues">here</a> if not done already.
-
-<h1>Getting it!</h1>
-
-This website just contains the source code. I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
