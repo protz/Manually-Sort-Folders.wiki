@@ -22,7 +22,7 @@ This website is about the development version. The stable version is available o
 
 <h2>Development version</h2>
 
-I regularly upload pre-packaged builds <a href="http://jonathan.xulforum.org/files/tbsortfolders.xpi">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
+I regularly upload pre-packaged builds <a href="https://protzenko.fr/jonathan/manually-sort-folders/">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
 
 <h1>Bugs/feature requests</h1>
 
