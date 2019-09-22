@@ -18,11 +18,13 @@ This website just contains the source code.
 
 <h2>Stable version</h2>
 
-This website is about the development version. The stable version is available on <a href="https://addons.thunderbird.net/addon/manually-sort-folders/">addons.thunderbird.net</a>.
+This website is about the development version.
+
+The stable version is available on <a href="https://addons.thunderbird.net/addon/manually-sort-folders/">addons.thunderbird.net</a>, with the Version History shown <a href="https://addons.thunderbird.net/addon/manually-sort-folders/versions/">here</a>.
 
 <h2>Development version</h2>
 
-I regularly upload pre-packaged builds <a href="https://protzenko.fr/jonathan/manually-sort-folders/">here</a> but you might want to read the <a href="http://jonathan.xulforum.org/files/Changelog_tbsortfolders">changelog</a> before.
+Pre-packaged development builds are uploaded <a href="https://protzenko.fr/jonathan/manually-sort-folders/">here</a>.
 
 <h1>Bugs/feature requests</h1>
 
