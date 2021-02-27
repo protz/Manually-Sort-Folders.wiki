@@ -14,7 +14,8 @@ Here is an account with perfectly sorted folders:
 
 <h1>Downloads</h1>
 
-This website just contains the source code.
+Download tbsortfolders@xulforum.org.xpi from "Releases section":https://github.com/protz/Manually-Sort-Folders/releases
+You can also download its source code from the same location.
 
 <h2>Stable version</h2>
 
