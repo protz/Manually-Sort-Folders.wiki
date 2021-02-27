@@ -14,14 +14,17 @@ Here is an account with perfectly sorted folders:
 
 <h1>Downloads</h1>
 
-Download tbsortfolders@xulforum.org.xpi from "Releases section":https://github.com/protz/Manually-Sort-Folders/releases
-You can also download its source code from the same location.
-
 <h2>Stable version</h2>
 
 This website is about the development version.
 
 The stable version is available on <a href="https://addons.thunderbird.net/addon/manually-sort-folders/">addons.thunderbird.net</a>, with the Version History shown <a href="https://addons.thunderbird.net/addon/manually-sort-folders/versions/">here</a>.
+
+<h2>Release candidate version (similar to stable version)</h2>
+
+You can find the version to be released <a href="https://github.com/protz/Manually-Sort-Folders/releases">here</a>.
+Download tbsortfolders@xulforum.org.xpi and install it.
+You can also download its source code from the same location.
 
 <h2>Development version</h2>
 
