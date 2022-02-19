@@ -30,6 +30,12 @@ You can also download its source code from the same location.
 
 Pre-packaged development builds are uploaded <a href="https://protzenko.fr/jonathan/manually-sort-folders/">here</a>.
 
+<h1>For SeaMonkey</h1>
+
+Manually Sort Folders for SeaMonkey is also now available.
+Its development is being carried out in the <a href="https://github.com/protz/Manually-Sort-Folders/tree/SeaMonkey">&quot;SeaMonkey&quot; branch</a> of this repository.
+The stable version is available on the <a href="https://addons.thunderbird.net/ja/seamonkey/addon/manually-sort-folders-sm/">seamonkey section of addons.thunderbird.net</a>, with the Version History shown <a href="https://addons.thunderbird.net/ja/seamonkey/addon/manually-sort-folders-sm/versions/">here</a>.
+
 <h1>Bugs/feature requests</h1>
 
 I welcome bug reports and feature requests. Please add them <a href="http://github.com/protz/Manually-Sort-Folders/issues">here</a> if not done already.
